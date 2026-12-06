@@ -178,6 +178,19 @@ const components = [
     ],
   },
   {
+    title: "خلايا الفيديو (ريلز)",
+    icon: "sicon-image",
+    name: "comb-reels",
+    props: { "min-height": "560px" },
+    fields: reelsFields({ kicker: ["من المنحل", "From the apiary"], title: ["العسل وهو يُقطف ويُعبّأ", "Honey being harvested and jarred"], text: ["", ""],
+      items: [
+        ["https://videos.pexels.com/video-files/5615256/5615256-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/5615256/pexels-photo-5615256.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملعقة الصباح", "Morning spoon"], ["سدر الباحة", "Al Baha sidr"], ["اطلب السدر", "Order sidr"], "#origins"],
+        ["https://videos.pexels.com/video-files/6421446/6421446-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6421446/pexels-photo-6421446.jpeg?auto=compress&cs=tinysrgb&w=600", ["لحظة السكب", "The pour"], ["بدون تسخين", "Never heated"], ["", ""], ""],
+        ["https://videos.pexels.com/video-files/7281326/7281326-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7281326/pexels-photo-7281326.jpeg?auto=compress&cs=tinysrgb&w=600", ["البرطمان", "The jar"], ["٥٠٠ غرام", "500 g"], ["اختر الحجم", "Pick a size"], "#sizes"],
+        ["https://videos.pexels.com/video-files/6421251/6421251-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6421251/pexels-photo-6421251.jpeg?auto=compress&cs=tinysrgb&w=600", ["قرص الشمع", "The comb"], ["حصاد ٢٠٢٦", "2026 harvest"], ["", ""], ""],
+      ] }),
+  },
+  {
     title: "أسئلة الشهد",
     icon: "sicon-help",
     name: "honey-faq",
@@ -245,6 +258,13 @@ const components = [
     }),
   },
   {
+    title: "ملصق خصم الشهد (نافذة الخصم)",
+    icon: "sicon-star",
+    name: "comb-offer",
+    props: { "min-height": "320px" },
+    fields: offerFields({ kicker: ["ملعقة على حسابنا", "A spoon on us"], title: ["خصم على البرطمان الأول", "Off your first jar"], text: ["استخدم الكود واحصل على ملعقة خشب مع طلبك.", "Use the code and get a wooden dipper with your order."], percent: ["٢٠٪", "20%"], code: "SHAHD20", note: ["على برطمانات ٥٠٠ غ و١ كغ.", "On 500 g and 1 kg jars."], button: ["اطلب الآن", "Order now"], image: IMG.dip }),
+  },
+  {
     title: "فوتر الشهد",
     icon: "sicon-store",
     name: "comb-footer",
@@ -261,26 +281,6 @@ const components = [
       waMessage: ["مرحباً، عندي سؤال عن العسل", "Hello, I have a question about the honey"],
       waBg: "#6b7d2b", waInk: "#ffffff", topBg: "#c9861a", topInk: "#2a1a08",
     }),
-  },
-  {
-    title: "خلايا الفيديو (ريلز)",
-    icon: "sicon-image",
-    name: "comb-reels",
-    props: { "min-height": "560px" },
-    fields: reelsFields({ kicker: ["من المنحل", "From the apiary"], title: ["العسل وهو يُقطف ويُعبّأ", "Honey being harvested and jarred"], text: ["", ""],
-      items: [
-        ["https://videos.pexels.com/video-files/5615256/5615256-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/5615256/pexels-photo-5615256.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملعقة الصباح", "Morning spoon"], ["سدر الباحة", "Al Baha sidr"], ["اطلب السدر", "Order sidr"], "#origins"],
-        ["https://videos.pexels.com/video-files/6421446/6421446-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6421446/pexels-photo-6421446.jpeg?auto=compress&cs=tinysrgb&w=600", ["لحظة السكب", "The pour"], ["بدون تسخين", "Never heated"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/7281326/7281326-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7281326/pexels-photo-7281326.jpeg?auto=compress&cs=tinysrgb&w=600", ["البرطمان", "The jar"], ["٥٠٠ غرام", "500 g"], ["اختر الحجم", "Pick a size"], "#sizes"],
-        ["https://videos.pexels.com/video-files/6421251/6421251-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6421251/pexels-photo-6421251.jpeg?auto=compress&cs=tinysrgb&w=600", ["قرص الشمع", "The comb"], ["حصاد ٢٠٢٦", "2026 harvest"], ["", ""], ""],
-      ] }),
-  },
-  {
-    title: "ملصق خصم الشهد (نافذة الخصم)",
-    icon: "sicon-star",
-    name: "comb-offer",
-    props: { "min-height": "320px" },
-    fields: offerFields({ kicker: ["ملعقة على حسابنا", "A spoon on us"], title: ["خصم على البرطمان الأول", "Off your first jar"], text: ["استخدم الكود واحصل على ملعقة خشب مع طلبك.", "Use the code and get a wooden dipper with your order."], percent: ["٢٠٪", "20%"], code: "SHAHD20", note: ["على برطمانات ٥٠٠ غ و١ كغ.", "On 500 g and 1 kg jars."], button: ["اطلب الآن", "Order now"], image: IMG.dip }),
   },
 ];
 
