@@ -292,7 +292,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-honey-landing",
-  name: { ar: "مجموعة العسل", en: "Honey" },
+  name: { ar: "مجموعة العسل", en: "Saji Honey" },
   description: {
     ar: "صفحتا هبوط لمتاجر العسل. شهد تعرض البرطمان وأنواع العسل وتقرير المختبر والأحجام وتقويم الحصاد وطرق الاستخدام، ورحيق تختصر الطريق إلى الحجم والمختبر والآراء.",
     en: "Two landing pages for honey stores. Shahd shows the jar, honey types, the lab report, sizes, a harvest calendar and uses. Raheeq goes straight to size, lab and reviews.",
