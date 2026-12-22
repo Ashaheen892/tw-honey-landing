@@ -3453,20 +3453,20 @@
         {
             "id": "73733b51-b4ab-45a1-a421-740bfe8c75fb",
             "path": "templates.shahd",
-            "category_id": "",
+            "category_id": 1337421468,
             "primary_color": "#c9861a",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/naba0lfah1t5/shahd"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/naba0lfah1t5/shahd",
+            "is_default": true
         },
         {
             "id": "994e1a0c-af8a-45a6-a3e3-8ad7a6f4bf7e",
             "path": "templates.raheeq",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#6b7d2b",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/naba0lfah1t5/raheeq"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/naba0lfah1t5/raheeq",
+            "is_default": false
         }
     ]
 }
