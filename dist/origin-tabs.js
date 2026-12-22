@@ -163,9 +163,6 @@ const LIGHT = "--ink:#3b2410; --ink-soft:#5a4127; --muted:#8f7a5f; --line:#ead9b
 html[data-lp-editing="0"] .hn-empty, html[data-lp-editing="0"] .hn-hint { display: none !important; }
 .hn-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.hn-host) { background: #fbf4e6; }
-html.hn-mode-light { ${LIGHT} }
-html.hn-mode-dark { ${DARK} }
-html.hn-mode-dark body:has(.hn-host) { background: #17110a; }
 .component-card:has(> .hn-host:not(:empty)) { min-height: 0; }
 .hn-root {
   ${LIGHT}
@@ -174,13 +171,8 @@ html.hn-mode-dark body:has(.hn-host) { background: #17110a; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--hn-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.hn-kit-font .hn-root { --display:'Katibeh', serif; --sans:'Zain', system-ui, sans-serif; font-family: var(--sans); }
 .hn-root.hn-light { ${LIGHT} }
-.hn-root.hn-dark, html.hn-mode-dark .hn-root.hn-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.hn-mode-light) body:has(.hn-host) { background: #17110a; }
-  html:not(.hn-mode-light) .hn-root.hn-auto { ${DARK} }
-}
+.hn-root.hn-dark { ${DARK} }
 .hn-root *, .hn-root *::before, .hn-root *::after { box-sizing: border-box; }
 .hn-root img { max-width: 100%; display: block; }
 .hn-root :where(a) { color: inherit; text-decoration: none; }

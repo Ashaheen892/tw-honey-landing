@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, reelsFields, offerFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(4921856, 1100),
@@ -24,23 +24,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس الشهد",
-    icon: "sicon-store",
-    name: "comb-bar",
-    props: { "min-height": "76px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 120×104 بكسل. تُقص على شكل خلية سداسية. تظهر بحجم ٣٠×٢٦ بكسل.",
-      bars: [
-        ["عسل سدر جديد من حصاد هذا الموسم", "New sidr honey from this season", "image", "", IMG.thumb, "right"],
-        ["كل دفعة مع تقرير مختبر", "A lab report with every batch", "icon", "sicon-shield-check", "", "still"],
-        ["شحن مبرد مجاني فوق ٢٥٠ ر.س", "Free shipping over SAR 250", "icon", "sicon-shipping-fast", "", "right"],
-      ],
-      brand: ["شهد", "Shahd"], mark: ["عسل من المنحل إلى بيتك", "honey from hive to home"],
-      links: [[["الأنواع", "Types"], "#origins"], [["المختبر", "Lab"], "#lab"], [["الأحجام", "Sizes"], "#sizes"], [["المواسم", "Seasons"], "#harvest"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط كاتبة للعناوين وزين للنص.",
-    }),
-  },
   {
     title: "واجهة الشهد",
     icon: "sicon-image",
@@ -186,7 +169,7 @@ const components = [
       items: [
         ["https://videos.pexels.com/video-files/5615256/5615256-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/5615256/pexels-photo-5615256.jpeg?auto=compress&cs=tinysrgb&w=600", ["ملعقة الصباح", "Morning spoon"], ["سدر الباحة", "Al Baha sidr"], ["اطلب السدر", "Order sidr"], "#origins"],
         ["https://videos.pexels.com/video-files/6421446/6421446-sd_360_640_30fps.mp4", "https://images.pexels.com/videos/6421446/pexels-photo-6421446.jpeg?auto=compress&cs=tinysrgb&w=600", ["لحظة السكب", "The pour"], ["بدون تسخين", "Never heated"], ["", ""], ""],
-        ["https://videos.pexels.com/video-files/7281326/7281326-sd_360_640_25fps.mp4", "https://images.pexels.com/videos/7281326/pexels-photo-7281326.jpeg?auto=compress&cs=tinysrgb&w=600", ["البرطمان", "The jar"], ["٥٠٠ غرام", "500 g"], ["اختر الحجم", "Pick a size"], "#sizes"],
+        ["https://videos.pexels.com/video-files/7281326/7281326-sd_360_640_25fps.mp4", "https://images.pexels.com/photos/4921856/pexels-photo-4921856.jpeg?auto=compress&cs=tinysrgb&w=1100", ["البرطمان", "The jar"], ["٥٠٠ غرام", "500 g"], ["اختر الحجم", "Pick a size"], "#sizes"],
         ["https://videos.pexels.com/video-files/6421251/6421251-sd_506_960_30fps.mp4", "https://images.pexels.com/videos/6421251/pexels-photo-6421251.jpeg?auto=compress&cs=tinysrgb&w=600", ["قرص الشمع", "The comb"], ["حصاد ٢٠٢٦", "2026 harvest"], ["", ""], ""],
       ] }),
   },
@@ -264,30 +247,12 @@ const components = [
     props: { "min-height": "320px" },
     fields: offerFields({ kicker: ["ملعقة على حسابنا", "A spoon on us"], title: ["خصم على البرطمان الأول", "Off your first jar"], text: ["استخدم الكود واحصل على ملعقة خشب مع طلبك.", "Use the code and get a wooden dipper with your order."], percent: ["٢٠٪", "20%"], code: "SHAHD20", note: ["على برطمانات ٥٠٠ غ و١ كغ.", "On 500 g and 1 kg jars."], button: ["اطلب الآن", "Order now"], image: IMG.dip }),
   },
-  {
-    title: "فوتر الشهد",
-    icon: "sicon-store",
-    name: "comb-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["حصاد السدر الجديد متوفر الآن — تقرير مختبر مع كل برطمان", "The new sidr harvest is in — a lab report with every jar"],
-      brand: ["شهد", "Shahd"], mark: ["عسل من المنحل إلى بيتك", "honey from hive to home"],
-      about: ["مناحل سعودية تبيع عسلها مباشرة، بدون خلط أو تسخين، مع تقرير مختبر لكل دفعة.", "Saudi apiaries selling their own honey direct, never blended or heated, with a lab report for every batch."],
-      payBg: "#fbf4e6", payInk: "#3b2410", payAccent: "#c9861a",
-      col1Title: ["المتجر", "Shop"],
-      col1: [[["أنواع العسل", "Types"], "#origins"], [["الأحجام", "Sizes"], "#sizes"], [["المواسم", "Seasons"], "#harvest"]],
-      col2: [[["تقرير المختبر", "Lab report"], "#lab"], [["الأسئلة", "Questions"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ شهد. جميع الحقوق محفوظة.", "© 2026 Shahd. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن العسل", "Hello, I have a question about the honey"],
-      waBg: "#6b7d2b", waInk: "#ffffff", topBg: "#c9861a", topInk: "#2a1a08",
-    }),
-  },
 ];
 
-const tail = ["honey-stats", "honey-apiaries", "hive-partners", "keeper-call", "comb-offer", "comb-footer"];
+const tail = ["honey-stats", "honey-apiaries", "hive-partners", "keeper-call", "comb-offer"];
 const templates = [
-  { name: "shahd", is_default: true, primary_color: "#c9861a", order: ["comb-bar", "comb-hero", "origin-tabs", "purity-lab", "jar-sizes", "harvest-calendar", "honey-uses", "keeper-notes", "comb-reels", "honey-faq", ...tail] },
-  { name: "raheeq", is_default: false, primary_color: "#6b7d2b", order: ["comb-bar", "comb-hero", "jar-sizes", "purity-lab", "keeper-notes", "comb-reels", "honey-faq", ...tail] },
+  { name: "shahd", is_default: true, primary_color: "#c9861a", order: ["comb-hero", "origin-tabs", "purity-lab", "jar-sizes", "harvest-calendar", "honey-uses", "keeper-notes", "comb-reels", "honey-faq", ...tail] },
+  { name: "raheeq", is_default: false, primary_color: "#6b7d2b", order: ["comb-hero", "jar-sizes", "purity-lab", "keeper-notes", "comb-reels", "honey-faq", ...tail] },
 ];
 
 writeBundle({
